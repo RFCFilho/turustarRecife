@@ -1,0 +1,136 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body{
+    background-image: url(/img/recife3.jpg);
+    background-repeat: no-repeat;
+    background-position: 3% 0;
+    background-size: cover;
+}
+.header{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding:20px 10%;
+    background: transparent;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 100;
+}
+.logo{
+    position: relative;
+    font-size: 50px; 
+    color: rgb(130, 167, 45);
+    text-decoration: none;
+    font-weight: 600;
+
+}
+nav {
+    background-color: #5a5656be;
+    overflow: hidden;
+    width: 100%
+}
+
+nav .logo {
+    color: rgb(236, 175, 7)6;
+    float: left;
+    display: block;
+    padding: 14px 16;
+}
+
+nav a {
+
+    font-size: 25px;
+    color: rgb(130, 167, 45);
+    text-decoration: none;
+    display: inline-block;
+    padding: 14px 16px;
+
+    font-weight: 500;
+    margin-left: 35px;
+}
+
+nav a:hover {
+    color: #1C88E6;
+    transition: .5s;
+    background-color: #23527a;
+    border-radius: 50%;
+}
+
+#menu-icon{
+    font-size: 3.6rem;
+    color: #ededed;
+    cursor: pointer;
+    display: none;
+}
+
+section{
+    min-height: 100vh;
+    padding: 10rem 9% 2rem;
+}
+
+.home{
+    position: relative;
+    width: 100%;
+    justify-content: space-between;
+    height: 100vh;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    padding: 70px 10% 0;
+}
+
+.home-content{
+    max-width: 600px;
+}
+
+.home-content h3{
+    font-size: 32px;
+    font-weight: 700;
+    color: rgb(178, 176, 196);
+}
+.home-content h1{
+    font-size: 56px;
+    font-weight: 700;
+    margin: -3px 0;
+    color: rgb(178, 176, 196);
+}
+.home-content p{
+    font-size: 20px;
+    color: rgb(178, 176, 196);
+}
+.home-sci a{
+    display:inline-flex;
+    justify-content: center;
+    align-items: center;
+    width: 60px;
+    background: transparent;
+    border:2px solid #1C88E6;
+    border-radius: 50%;
+    font-size: 60px;
+    color: #d0d33c;
+    text-decoration: none;
+    margin: 30px 15px 30px 0;
+}
+.home-sci a:hover{
+    background: #1C88E6;
+    box-shadow: 0 0 20px #1C88E6;
+}
+.btn-box{
+    display: inline-block;
+    padding: 12px 28px;
+    background: #1C88E6;
+    border-radius: 50px;
+    font-size: 16px;
+    color: #f0ebeb;
+    letter-spacing: 1px;
+    text-decoration: none;
+    font-weight: 600;
+}
